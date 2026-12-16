@@ -6,8 +6,8 @@ A digital fashion marketplace concept designed to bring independent Pakistani fa
 
 ## Explore the Project
 
-- **Live Website:** [Open Designers Hub](ADD_YOUR_LIVE_WEBSITE_LINK_HERE)
-- **GitHub Repository:** [View Source Code](ADD_YOUR_GITHUB_REPOSITORY_LINK_HERE)
+- **Live Website:** https://maheen-dotcom.github.io/Designers-Hub-Innovation-Pitch/
+- **GitHub Repository:** https://github.com/Maheen-dotcom/Designers-Hub-Innovation-Pitch
 
 ## About Designers Hub
 
